@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soy Miguel
 
-<!--
-**miguelbn242-cell/miguelbn242-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de cuarto año del **Doble Grado en Ingeniería Informática y Administración y Dirección de Empresas (ADE)**, con interés en el desarrollo de software, las bases de datos y la resolución práctica de problemas.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías y herramientas
+- **Lenguajes:** C#, SQL, Python, Java, JavaScript / Node.js
+- **Entornos y bases de datos:** Visual Studio, SQL Server, Entity Framework, Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Proyectos en los que trabajo
+- **F1Gest:** aplicación de escritorio en C# (Windows Forms) y SQL Server para gestionar pilotos, contratos, participaciones en carreras y eventos de Fórmula 1.
+- **Proyectos web y juegos interactivos:** aplicaciones y pequeños retos/puzles desarrollados por cuenta propia para practicar lógica y diseño.
+
+### 📫 Contacto
+- Correo: miguel.b.n.242@gmail.com
